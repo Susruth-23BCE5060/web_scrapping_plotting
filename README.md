@@ -27,13 +27,13 @@ plotly: For creating interactive visualizations.
 # How to Run the Project
 Clone the repository:
 
-git clone https://github.com/Susruth-23BCE5060/web_scrapping_plotting.git
+(((git clone https://github.com/Susruth-23BCE5060/web_scrapping_plotting.git
 
-cd web_scrapping_plotting
+cd web_scrapping_plotting)))
 
 Install the dependencies:
 
-pip install yfinance requests bs4 pandas plotly
+(((pip install yfinance requests bs4 pandas plotly)))
 
 Run the Jupyter Notebook:
 
